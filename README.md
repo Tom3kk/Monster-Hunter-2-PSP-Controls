@@ -11,7 +11,7 @@ It ports only the PSP-style button/control remapping from [MH2Plus](https://gith
 1. Obtain a Monster Hunter 2 ISO already patched with the **BREAK ARTS English Patch** (!!this mod has NOT been tested on unpatched versions!!).
 2. Open **Delta Patcher** / **xdeltaUI** (or run `xdelta.exe`):
    - **Patch:** `MH2_BreakArts_ControlsOnly.xdelta`
-   - **Source file:** Your game.iso
+   - **Source file:** `Your game.iso`
    - **Output file:** e.g. `Monster Hunter 2.iso`
    ```powershell
    xdelta.exe -d -s "Monster Hunter 2 (English).iso" "MH2_BreakArts_ControlsOnly.xdelta" "Monster Hunter 2 (English - Controls).iso"
